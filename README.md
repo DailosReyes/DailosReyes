@@ -2,7 +2,7 @@
 
 <!-- Banner superior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Dailos%20Hern%C3%A1ndez&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multiplatform%20%2B%20Backend%20Developer&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Dailos%20Reyes&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multiplatform%20%2B%20Backend%20Developer&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <!-- Navbar -->
