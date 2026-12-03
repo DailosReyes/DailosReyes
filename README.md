@@ -48,6 +48,20 @@
   <a href="mailto:tuemail@ejemplo.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
+<table align="center">
+  <tr>
+    <td width="150" align="center">
+      <img src="./kurosawa.png" width="130" />
+    </td>
+    <td>
+      <blockquote>
+        <i>"No puedo borrar lo que hice, así que lo único que me queda es cargar con ello y seguir adelante."</i><br>
+        <b>— Kakeru Kurosawa (Onani Master Kurosawa)</b>
+      </blockquote>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <img src="https://count.getloli.com/@TU_USUARIO?name=DailosReyes&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
 </p>
