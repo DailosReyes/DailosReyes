@@ -1,26 +1,35 @@
-<!-- Banner superior animado -->
+<a name="top"></a>
+
+<!-- Banner superior -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Dailos%20Hern%C3%A1ndez&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multiplatform%20%2B%20Backend%20Developer&descAlignY=58&descSize=18" width="100%" />
 </p>
 
-<!-- Texto dinámico (Typing SVG) -->
+<!-- Navbar -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Desarrollador+Multiplataforma+(DAM);Backend+con+Python+%26+Spring+Boot;Apps+Android%2C+Angular+%26+Desktop;Construyendo+c%C3%B3digo+limpio+y+directo" alt="Typing SVG" />
-  </a>
+  <a href="#-sobre-mí"><img src="https://img.shields.io/badge/Sobre_mí-1a1b27?style=for-the-badge&logo=person&logoColor=7aa2f7" /></a>
+  <a href="#-stack-tecnológico"><img src="https://img.shields.io/badge/Stack-1a1b27?style=for-the-badge&logo=codeigniter&logoColor=7aa2f7" /></a>
+  <a href="#-actividad-y-estadísticas"><img src="https://img.shields.io/badge/Estadísticas-1a1b27?style=for-the-badge&logo=chartdotjs&logoColor=7aa2f7" /></a>
+  <a href="#-filosofía"><img src="https://img.shields.io/badge/Filosofía-1a1b27?style=for-the-badge&logo=bookstack&logoColor=7aa2f7" /></a>
+  <a href="https://dailosreyes.github.io/Hobbies/"><img src="https://img.shields.io/badge/Mis_Hobbies_Web-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=1a1b27" /></a>
 </p>
 
+<!-- Texto dinámico -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Desarrollador+Multiplataforma+(DAM);Backend+con+Python+%26+Spring+Boot;Apps+Android%2C+Angular+%26+Desktop;Construyendo+c%C3%B3digo+limpio+y+directo" alt="Typing SVG" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+### Sobre mí
+- Desarrollando soluciones **Backend y CMS** con **Python + Angular**.
+- Experiencia creando apps nativas **Android (Java)**, escritorio (**JavaFX / WPF**) y APIs REST (**Spring Boot**).
+- En mi tiempo libre experimento con desarrollo de videojuegos 2D en **Godot Engine**.
+- Desde Andalucía, España.
+
 ---
 
-### 🚀 Sobre mí
-- 🔭 Actualmente desarrollando soluciones **Backend y CMS** con **Python + Angular**.
-- 📱 Experiencia creando apps nativas **Android (Java)**, escritorio (**JavaFX / WPF**) y APIs REST (**Spring Boot**).
-- 🎮 En mi tiempo libre experimento con desarrollo de videojuegos 2D en **Godot Engine**.
-- 📍 Desde Andalucía, España.
-
----
-
-### 🛠️ Stack Tecnológico
+### Stack Tecnológico
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,python,angular,cs,dotnet,androidstudio,godot,postgres,mongodb,docker,git,linux&perline=7" />
@@ -28,25 +37,15 @@
 
 ---
 
-### 📊 Actividad y Estadísticas
+### Actividad y Estadísticas
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=DailosReyes&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DailosReyes&theme=tokyonight" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DailosReyes&theme=tokyonight" width="95%" />
 </p>
 
 ---
 
-### 📫 Conecta conmigo
-
-<p align="center">
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:tuemail@ejemplo.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+### Filosofía
 
 <table align="center">
   <tr>
@@ -62,11 +61,26 @@
   </tr>
 </table>
 
+---
+
+### Conecta conmigo y Explora más
+
 <p align="center">
-  <img src="https://count.getloli.com/@TU_USUARIO?name=DailosReyes&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
+  <a href="https://dailosreyes.github.io/Hobbies/"><img src="https://img.shields.io/badge/Explorar_Mis_Hobbies-7aa2f7?style=for-the-badge&logo=gamepad&logoColor=1a1b27" /></a>
+  <a href="https://github.com/DailosReyes?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" /></a>
+  <a href="mailto:dailos07reyes@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<!-- Banner inferior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" />
+  <img src="https://count.getloli.com/@DailosReyes?name=DailosReyes&theme=rule34&padding=7&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" />
+</p>
+
+<p align="center">
+  <a href="#top">
+    <img src="https://img.shields.io/badge/⬆_Volver_arriba-1a1b27?style=for-the-badge&logoColor=7aa2f7" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=120&section=footer&text=Gracias%20por%20pasarte%20por%20mi%20perfil&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" />
 </p>
