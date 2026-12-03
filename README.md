@@ -49,7 +49,7 @@
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <img src="https://count.getloli.com/@TU_USUARIO?name=DailosReyes&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
 </p>
 
 <!-- Banner inferior -->
