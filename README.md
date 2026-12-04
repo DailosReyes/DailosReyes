@@ -68,7 +68,7 @@
 <p align="center">
   <a href="https://dailosreyes.github.io/Hobbies/"><img src="https://img.shields.io/badge/Explorar_Mis_Hobbies-7aa2f7?style=for-the-badge&logo=gamepad&logoColor=1a1b27" /></a>
   <a href="https://github.com/DailosReyes?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" /></a>
-  <a href="mailto:dailos07reyes@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dailos07reyes@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
